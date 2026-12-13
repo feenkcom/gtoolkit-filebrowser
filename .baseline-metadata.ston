@@ -1,7 +1,7 @@
 {
 	"repositories" : {
-		"github://feenkcom/gtoolkit-spotter/src" : "v0.9.224",
-		"github://feenkcom/gtoolkit-phlow/src" : "v0.9.262",
-		"github://feenkcom/gtoolkit-inspector/src" : "v0.9.413"
+		"github://feenkcom/gtoolkit-spotter/src" : "v0.9.225",
+		"github://feenkcom/gtoolkit-phlow/src" : "v0.9.263",
+		"github://feenkcom/gtoolkit-inspector/src" : "v0.9.414"
 	}
 }
